@@ -1,0 +1,17 @@
+# Known phishing domains - one per line
+# This is a sample blacklist for demonstration
+paypa1.com
+paypa1-login.com
+g00gle.com
+microsooft.com
+amazn.com
+facebbook.com
+twittter.com
+bankofamerica-login.com
+chase-secure.com
+wells-fargo-secure.com
+apple-id-verify.com
+netflix-billing.com
+phishing-example.com
+fake-bank.com
+suspicious-site.net
